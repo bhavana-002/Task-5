@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CEO Anime Dashboard</title>
+  <link rel="stylesheet" href="task5.css">
+</head>
+<body>
+  <header>
+    <h1>CEO Anime Dashboard 🖤</h1>
+    <nav>
+      <button class="tab-btn" data-tab="dashboard">Dashboard</button>
+      <button class="tab-btn" data-tab="projects">Anime Levels</button>
+      <button class="tab-btn" data-tab="notes">Notes</button>
+      <button class="tab-btn" data-tab="contact">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+    
+    <section id="dashboard" class="tab-content">
+      <h2>Anime Stats 📊</h2>
+      <div class="stats-grid">
+        <div class="stat-card">Episodes Watched: <span id="episodes">145</span></div>
+        <div class="stat-card">Anime Completed: <span id="completed">18</span></div>
+        <div class="stat-card">Hours Binged: <span id="hours">96</span></div>
+      </div>
+
+      <h3>Currently Watching 🍿</h3>
+      <div id="currentAnime">
+        <img src="images attack on titan.jpeg" alt="Attack on Titan" width="120">
+        <p>Attack on Titan: Season 2</p>
+      </div>
+
+      <h3>Progress</h3>
+      <div class="progress-bar">
+        <div class="progress" style="width: 65%;">65%</div>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="tab-content hidden">
+      <h2>Anime Levels 🎌</h2>
+
+      <div class="level">
+        <h3>Beginner 🌱</h3>
+        <ul id="beginnerList">
+          <li>
+            <img src="demon slayer.jpeg" alt="Demon slayer" width="50">
+            Demon slayer
+            <button onclick="this.parentElement.remove()">X</button>
+          </li>
+          <li>
+            <img src="mikey.jpeg" alt="Tokyo revengers" width="50">
+            Tokyo revengers
+            <button onclick="this.parentElement.remove()">X</button>
+          </li>
+        </ul>
+        <input type="text" id="beginnerInput" placeholder="Add Beginner Anime">
+        <button onclick="addAnime('beginner')">Add</button>
+      </div>
+
+      <div class="level">
+        <h3>Intermediate ⚔️</h3>
+        <ul id="intermediateList">
+          <li>
+            <img src="myh.jpeg" alt="My Hero Academia" width="50">
+            My Hero Academia
+            <button onclick="this.parentElement.remove()">X</button>
+          </li>
+          <li>
+            <img src="naruto.jpeg" alt="Naruto" width="50">
+            Naruto
+            <button onclick="this.parentElement.remove()">X</button>
+          </li>
+           <li>
+            <img src="kira.jpeg" alt="Death Note" width="50">
+            Death Note
+            <button onclick="this.parentElement.remove()">X</button>
+          </li>
+        </ul>
+        <input type="text" id="intermediateInput" placeholder="Add Intermediate Anime">
+        <button onclick="addAnime('intermediate')">Add</button>
+      </div>
+
+      <div class="level">
+        <h3>Advanced 🔥</h3>
+        <ul id="advancedList">
+          <li>
+            <img src="one piece.jpeg" alt="One piece" width="50">
+            One piece
+            <button onclick="this.parentElement.remove()">X</button>
+          </li>
+          <li>
+            <img src="images attack on titan.jpeg" alt="Attack on titan" width="50">
+            Attack on titan
+            <button onclick="this.parentElement.remove()">X</button>
+          </li>
+        </ul>
+        <input type="text" id="advancedInput" placeholder="Add Advanced Anime">
+        <button onclick="addAnime('advanced')">Add</button>
+      </div>
+    </section>
+
+    
+    <section id="notes" class="tab-content hidden">
+      <h2>Anime Quotes & Notes 📝</h2>
+      <textarea id="noteInput" placeholder="Write your thoughts or fav quotes..."></textarea>
+      <button id="saveNoteBtn">Save Note</button>
+      <ul id="noteList"></ul>
+    </section>
+
+    
+    <section id="contact" class="tab-content hidden">
+      <h2>Contact Me 📬</h2>
+      <form id="contactForm">
+        <input type="text" id="contactName" placeholder="Your Name" required>
+        <input type="email" id="contactEmail" placeholder="Your Email" required>
+        <textarea id="contactMessage" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="task5.js"></script>
+</body>
+</html>
